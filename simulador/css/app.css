@@ -13,7 +13,7 @@ button { font-family: inherit; }
 /* ---------- barra superior ---------- */
 .top { display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 14px; background: var(--green-top); color: #fff; flex: none; }
 .top .brand { display: flex; align-items: center; }
-.top .brand img { display: block; height: 22px; width: auto; }
+.top .brand img { display: block; height: 26px; width: auto; }
 .top .sep { width: 1px; height: 20px; background: rgba(255,255,255,.35); }
 .top .appname { font-weight: 600; font-size: 14px; }
 .top .docname { font-size: 13px; opacity: .92; padding: 3px 8px; border-radius: 4px; background: rgba(255,255,255,.12); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 32vw; }
